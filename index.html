@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Senior Design Project Portfolio: Vision-Guided Dual-Arm Robotic System for Cooperative Object Manipulation and Assembly - School of Automation and Robotics, KLE Technological University.">
+  <title>Home | Team 00 - Senior Design Project</title>
+  
+  <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Project Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- =========================================================================
+       Navigation Header (Team 00 Reference Layout)
+       ========================================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="team.html" class="nav-link">Team</a></li>
+        <li><a href="theme.html" class="nav-link">Theme</a></li>
+        <li><a href="problem-statement.html" class="nav-link">Problem Statement</a></li>
+        <li><a href="gantt-chart.html" class="nav-link">Gantt Chart</a></li>
+        <li><a href="literature-survey.html" class="nav-link">Literature Survey</a></li>
+        <li><a href="market-patent-survey.html" class="nav-link">Market & Patent Survey</a></li>
+        <li><a href="engineering-design.html" class="nav-link">Engineering Design</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================================
+         Home Hero Section with Blurred Background Photo
+         ========================================================================= -->
+    <section class="hero-section" id="hero">
+      <!-- 
+        =======================================================================
+        BLURRED BACKGROUND PHOTO:
+        - Place your image inside the "assets/" folder (e.g. assets/hero_dual_arm.jpg or assets/my_photo.jpg)
+        - Update the 'src' below with your file path
+        - You can fine-tune blur and brightness in styles.css under :root (--hero-bg-blur, --hero-bg-brightness)
+        =======================================================================
+      -->
+      <div class="hero-backdrop" aria-hidden="true">
+        <img src="assets/hero_dual_arm.jpg" alt="Robotics System Background" class="hero-backdrop-img" id="heroBackdropImg">
+        <div class="hero-backdrop-overlay"></div>
+      </div>
+
+      <div class="container hero-container-inner">
+        <div class="hero-content-center">
+          <div class="hero-badge-group">
+            <span class="badge-tag highlight">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                <path d="M2 17l10 5 10-5"></path>
+                <path d="M2 12l10 5 10-5"></path>
+              </svg>
+              Senior Design Project (SDP) • 2025–2026
+            </span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="gradient-text">Vision-Guided Dual-Arm Robotic System</span> for Cooperative Object Manipulation and Assembly
+          </h1>
+        </div>
+
+        <!-- Floating 4-Metric Grid (Minor Project Reference Style) -->
+        <div class="hero-metrics-floating">
+          <div class="hero-metric-card">
+            <span class="hero-metric-value">2 Arms</span>
+            <span class="hero-metric-title">Dual-Arm Synchronization</span>
+            <span class="hero-metric-desc">Bimanual cooperative motion</span>
+          </div>
+          <div class="hero-metric-card">
+            <span class="hero-metric-value">13-DoF</span>
+            <span class="hero-metric-title">Dual-Arm Kinematics</span>
+            <span class="hero-metric-desc">6 + 6 DoF arms & waist axis</span>
+          </div>
+          <div class="hero-metric-card">
+            <span class="hero-metric-value">Real-Time</span>
+            <span class="hero-metric-title">Vision-Guided Control</span>
+            <span class="hero-metric-desc">RGB-D 6D pose estimation</span>
+          </div>
+          <div class="hero-metric-card">
+            <span class="hero-metric-value">Team 00</span>
+            <span class="hero-metric-title">KLE Tech Researchers</span>
+            <span class="hero-metric-desc">School of Automation & Robotics</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         Project Documentation Portal Directory
+         ========================================================================= -->
+    <section class="section-content" style="background: #ffffff; border-top: 1px solid var(--border-light); border-bottom: 1px solid var(--border-light); padding: 4.5rem 0;">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Project Navigation</span>
+          <h2 class="section-title">Senior Design Project Portfolio Sections</h2>
+          <p class="section-subtitle">
+            Explore the comprehensive documentation, team structure, research surveys, engineering design, and project roadmap.
+          </p>
+        </div>
+
+        <div class="home-directory-grid">
+          <!-- 1. Team -->
+          <a href="team.html" class="dir-card">
+            <div class="dir-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3 class="dir-title">Team & Mentors</h3>
+            <p class="dir-desc">Student researchers (Sanket, Prajwal, Maitri, Katila), Guides, Course Coordinators, and HOD leadership details.</p>
+            <div class="dir-arrow">
+              <span>View Team</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </div>
+          </a>
+
+          <!-- 2. Theme -->
+          <a href="theme.html" class="dir-card">
+            <div class="dir-icon" style="background: #f0fdfa; color: #0d9488;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+            </div>
+            <h3 class="dir-title">Theme</h3>
+            <p class="dir-desc">Core thematic domains: Vision-guided robotics, multi-arm cooperative kinematics, and modern smart automation.</p>
+            <div class="dir-arrow" style="color: #0d9488;">
+              <span>Explore Theme</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </div>
+          </a>
+
+          <!-- 3. Problem Statement -->
+          <a href="problem-statement.html" class="dir-card">
+            <div class="dir-icon" style="background: #faf5ff; color: #7c3aed;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="8" x2="12" y2="12"></line>
+                <line x1="12" y1="16" x2="12.01" y2="16"></line>
+              </svg>
+            </div>
+            <h3 class="dir-title">Problem Statement</h3>
+            <p class="dir-desc">Detailed statement of the challenge, limitations of single-arm systems, and technical scope of cooperative manipulation.</p>
+            <div class="dir-arrow" style="color: #7c3aed;">
+              <span>Read Statement</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </div>
+          </a>
+
+          <!-- 4. Gantt Chart -->
+          <a href="gantt-chart.html" class="dir-card">
+            <div class="dir-icon" style="background: #eff6ff; color: #2563eb;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+            </div>
+            <h3 class="dir-title">Gantt Chart</h3>
+            <p class="dir-desc">Semester-wise project milestones, sprint breakdowns, task dependencies, and delivery timelines.</p>
+            <div class="dir-arrow">
+              <span>View Timeline</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </div>
+          </a>
+
+          <!-- 5. Literature Survey -->
+          <a href="literature-survey.html" class="dir-card">
+            <div class="dir-icon" style="background: #fff7ed; color: #ea580c;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+              </svg>
+            </div>
+            <h3 class="dir-title">Literature Survey</h3>
+            <p class="dir-desc">Comprehensive review of IEEE/academic literature on vision-based robotic manipulation, algorithms, and gaps identified.</p>
+            <div class="dir-arrow" style="color: #ea580c;">
+              <span>Explore Survey</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </div>
+          </a>
+
+          <!-- 6. Market & Patent Survey -->
+          <a href="market-patent-survey.html" class="dir-card">
+            <div class="dir-icon" style="background: #fdf2f8; color: #db2777;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+              </svg>
+            </div>
+            <h3 class="dir-title">Market & Patent Survey</h3>
+            <p class="dir-desc">Industrial market feasibility, commercial cobot benchmarks, patent landscape, and novelty proposition.</p>
+            <div class="dir-arrow" style="color: #db2777;">
+              <span>View Patents & Market</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </div>
+          </a>
+
+          <!-- 7. Engineering Design -->
+          <a href="engineering-design.html" class="dir-card" style="grid-column: span 3;">
+            <div class="dir-icon" style="background: #f0fdf4; color: #16a34a;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <h3 class="dir-title">Engineering Design</h3>
+            <p class="dir-desc">Hardware/Software architecture, kinematic simulation models, vision pipeline, closed-loop controllers, and mechanical gripper designs.</p>
+            <div class="dir-arrow" style="color: #16a34a;">
+              <span>View Engineering Architecture</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================================
+       Footer
+       ========================================================================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>© 2025–2026 Team 00 (Sanket, Prajwal, Maitri, Katila). All rights reserved.</p>
+        <p>KLE Technological University, Hubballi</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" color="#4ade80">
+      <path d="M20 6L9 17l-5-5"></path>
+    </svg>
+    <span id="toastMessage">USN copied to clipboard!</span>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
