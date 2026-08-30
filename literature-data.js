@@ -737,7 +737,7 @@ const literaturePapers = [
   },
   {
     id: 27,
-    authors: "P. Malvido Fresnillo; S. Vasudevan; et al.",
+    authors: "Pablo Malvido Fresnillo; Saigopal Vasudevan; Wael M. Mohammed; Jose A. Perez Garcia; Jose L. Martinez Lastra",
     year: 2025,
     title: "A Dual-Arm Robotic System for Automated Multi-Branch Wire Harness Assembly in Automotive Industry",
     problem: "Manipulating highly flexible, non-rigid wire harnesses and inserting multi-pin connectors into automotive fixtures.",
@@ -793,7 +793,7 @@ const literaturePapers = [
   },
   {
     id: 29,
-    authors: "M. Suomalainen; S. Calinon; E. Pignat; et al.",
+    authors: "Markku Suomalainen; Sylvain Calinon; Emmanuel Pignat; Ville Kyrki",
     year: 2019,
     title: "Improving Dual-Arm Assembly by Master-Slave Compliance",
     problem: "Excessive contact forces causing damage during tight-tolerance bimanual parts mating.",
@@ -821,7 +821,7 @@ const literaturePapers = [
   },
   {
     id: 30,
-    authors: "W. Bai; N. Zhang; B. Huang; Z. Wang; et al.",
+    authors: "Weibang Bai; Ningshan Zhang; Baoru Huang; Ziwei Wang; Francesco Cursi; Ying-Yu Tsai; B. Xiao; Eric M. Yeatman",
     year: 2021,
     title: "Dual-Arm Coordinated Manipulation for Object Twisting with Human Intelligence",
     problem: "Executing complex twisting, unscrewing, and cap removal actions requiring coordinated bimanual torque application.",
@@ -849,7 +849,7 @@ const literaturePapers = [
   },
   {
     id: 31,
-    authors: "S. Pantanetti; F. Emiliani; D. Costa; et al.",
+    authors: "Simone Pantanetti; Federico Emiliani; Daniele Costa; Giacomo Palmieri; Albin Bajrami",
     year: 2024,
     title: "From Single to Dual-Arm Collaborative Robotic Assembly: A Case Study at i-labs",
     problem: "Quantifying productivity, ergonomics, and economics when transitioning industrial cells from single-arm to dual-arm cobots.",
@@ -877,7 +877,7 @@ const literaturePapers = [
   },
   {
     id: 32,
-    authors: "Y. Shi; X. Sun; S. Zhou; W. Xu; et al.",
+    authors: "Yulong Shi; Xiangxu Sun; Shengli Zhou; Wentong Xu; Haibo Zhou",
     year: 2026,
     title: "Deep Reinforcement Learning-Based Intelligent Control Algorithm for Dual-Arm Robots",
     problem: "Autonomous collision avoidance and dynamic payload distribution during high-speed bimanual manipulation.",
@@ -933,7 +933,7 @@ const literaturePapers = [
   },
   {
     id: 34,
-    authors: "M. Vecerik; O. Sushkov; D. Barker; et al.",
+    authors: "Mel Vecerik; Oleg Sushkov; David Barker; Thomas Rothörl; Todd Hester; Jonathan Scholz",
     year: 2019,
     title: "A Practical Approach to Insertion with Variable Socket Position Using Deep Reinforcement Learning",
     problem: "Peg insertion into sockets that shift location dynamically or have loose mechanical tolerances.",
@@ -1045,7 +1045,7 @@ const literaturePapers = [
   },
   {
     id: 38,
-    authors: "A. Kamireddypalli; J. Moura; R. Buchanan; et al.",
+    authors: "Aditya Kamireddypalli; João Moura; Russell Buchanan; Sethu Vijayakumar; Subramanian Ramamoorthy",
     year: 2025,
     title: "ContactFusion: Stochastic Poisson Surface Maps from Visual and Contact Sensing",
     problem: "Building accurate 3D surface reconstructions of untextured or shiny metallic objects that confound standard depth cameras.",
@@ -1073,7 +1073,7 @@ const literaturePapers = [
   },
   {
     id: 39,
-    authors: "M. Abbas; A. Narayan; et al.",
+    authors: "Mohamed Abbas; Jyotindra Narayan; Santosha K. Dwivedy",
     year: 2023,
     title: "A Systematic Review on Cooperative Dual-Arm Manipulators: Modeling, Planning, Control, and Vision Strategies",
     problem: "Comprehensive synthesis of mathematical kinematics, bimanual coordination strategies, and vision pipelines.",
@@ -1125,7 +1125,7 @@ const literaturePapers = [
   },
   {
     id: 41,
-    authors: "Multi-author",
+    authors: "Kun Song; Shentao Ma; Gaoming Chen; Ninglong Jin; Guangbao Zhao; Mingyu Ding; Zhenhua Xiong; Jia Pan",
     year: 2025,
     title: "CollaBot: Vision-Language Guided Simultaneous Collaborative Manipulation",
     problem: "Simultaneous multi-arm multi-modal coordination for collaborative transport and assembly guided by vision-language models.",
