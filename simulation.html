@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gazebo Simulation — MyBuddy 280 cooperative 3-component assembly demonstration.">
+  <title>Simulation | MyBuddy 280</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/portfolio.css">
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="blueprint-grid" aria-hidden="true"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-brand"><span class="brand-mark">MB</span><span class="brand-text"><span class="brand-title">MyBuddy 280</span><span class="brand-sub">SDP • Team 01</span></span></a>
+      <nav class="nav-links-wrap" aria-label="Primary navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="overview.html" class="nav-link">Overview</a></li>
+          <li><a href="architecture.html" class="nav-link">Architecture</a></li>
+          <li><a href="engineering-design.html" class="nav-link">Engineering Design</a></li>
+          <li><a href="simulation.html" class="nav-link active">Simulation</a></li>
+          <li><a href="vision-system.html" class="nav-link">Vision System</a></li>
+          <li><a href="motion-planning.html" class="nav-link">Motion Planning</a></li>
+          <li><a href="performance.html" class="nav-link">Performance</a></li>
+          <li><a href="development.html" class="nav-link">Development</a></li>
+          <li><a href="team.html" class="nav-link">Team</a></li>
+          <span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer">
+    <a href="../index.html">Home</a><a href="overview.html">Overview &amp; Objectives</a><a href="architecture.html">System Architecture</a><a href="engineering-design.html">Engineering Design</a><a href="simulation.html">Gazebo Simulation</a><a href="vision-system.html">Vision System</a><a href="motion-planning.html">Motion Planning &amp; IK</a><a href="performance.html">Performance</a><a href="development.html">Development &amp; Gallery</a><a href="team.html">Team &amp; Future Scope</a>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="../index.html">Home</a><span>/</span><span>Simulation</span></div>
+        <h1 class="section-title">Gazebo <span class="text-grad">3-Component Assembly</span> Demonstration</h1>
+        <p class="section-desc">A simulated demonstration of the MyBuddy 280 dual-arm robotic system performing sequential three-component assembly (BLUE → RED → GREEN) in Gazebo.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="sim-player-shell reveal">
+          <div class="sim-viewport">
+            <video id="simVideo" poster="../assets/images/gazebo_dual_arm_setup.jpg" preload="metadata" playsinline>
+              <source src="../assets/videos/mybuddy_assembly_demonstration.mp4" type="video/mp4">
+              <source src="../assets/videos/mybuddy_assembly_demonstration.webm" type="video/webm">
+            </video>
+
+            <div class="sim-fallback" id="simFallback">
+              <div class="sim-fallback-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20 7 4"></polygon></svg>
+              </div>
+              <h3 style="font-family:var(--font-display);font-size:1.5rem;margin-bottom:0.5rem;">Gazebo Simulation Demonstration – Video Coming Soon</h3>
+              <p style="max-width:520px;color:var(--text-secondary);font-size:0.9rem;margin-bottom:1.1rem;">
+                Drop your rendered recording at the path below and refresh — the custom 16:9 player, timeline, and fullscreen controls will activate automatically.
+              </p>
+              <code class="mono" style="font-size:0.76rem;color:var(--accent-cyan);background:rgba(34,211,238,0.1);border:1px solid rgba(34,211,238,0.3);padding:0.45rem 0.9rem;border-radius:8px;">
+                assets/videos/mybuddy_assembly_demonstration.mp4 (or .webm)
+              </code>
+            </div>
+          </div>
+
+          <div class="sim-controls">
+            <button class="sim-ctrl-btn" id="playPauseBtn" aria-label="Play or pause simulation video">▶</button>
+            <span id="simTime">00:00 / 00:00</span>
+            <input type="range" class="sim-seek" id="simSeek" min="0" max="100" value="0" aria-label="Seek simulation video">
+            <button class="sim-ctrl-btn" id="fullscreenBtn" aria-label="Toggle fullscreen">⛶</button>
+          </div>
+        </div>
+
+        <div style="display:flex;justify-content:space-between;align-items:end;margin-bottom:1.25rem;flex-wrap:wrap;gap:0.75rem;" class="reveal">
+          <div>
+            <span class="mono" style="font-size:0.72rem;color:var(--accent-cyan);letter-spacing:0.1em;">ASSEMBLY SEQUENCE TIMELINE</span>
+            <h2 style="font-family:var(--font-display);font-size:1.55rem;">8-Stage Cooperative Stacking Protocol</h2>
+          </div>
+          <span class="status-pill status-planned">All stages pending final video verification</span>
+        </div>
+
+        <div class="assembly-grid reveal" id="assemblyGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;">
+      <div><div style="font-family:var(--font-display);font-weight:700;">MyBuddy 280 Dual-Arm Robotics Portfolio</div><div class="mono" style="font-size:0.72rem;color:var(--text-muted);">© 2025–2026 Team 01 • KLE Technological University</div></div>
+      <a href="vision-system.html" class="btn btn-secondary">Next: Vision System →</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status">Copied!</div>
+  <script src="../js/project-data.js"></script>
+  <script src="../js/portfolio.js"></script>
+</body>
+</html>

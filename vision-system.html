@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vision System — Chin & Top Camera perception architecture for MyBuddy 280.">
+  <title>Vision System | MyBuddy 280</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/portfolio.css">
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="blueprint-grid" aria-hidden="true"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-brand"><span class="brand-mark">MB</span><span class="brand-text"><span class="brand-title">MyBuddy 280</span><span class="brand-sub">SDP • Team 01</span></span></a>
+      <nav class="nav-links-wrap" aria-label="Primary navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="overview.html" class="nav-link">Overview</a></li>
+          <li><a href="architecture.html" class="nav-link">Architecture</a></li>
+          <li><a href="engineering-design.html" class="nav-link">Engineering Design</a></li>
+          <li><a href="simulation.html" class="nav-link">Simulation</a></li>
+          <li><a href="vision-system.html" class="nav-link active">Vision System</a></li>
+          <li><a href="motion-planning.html" class="nav-link">Motion Planning</a></li>
+          <li><a href="performance.html" class="nav-link">Performance</a></li>
+          <li><a href="development.html" class="nav-link">Development</a></li>
+          <li><a href="team.html" class="nav-link">Team</a></li>
+          <span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer">
+    <a href="../index.html">Home</a><a href="overview.html">Overview &amp; Objectives</a><a href="architecture.html">System Architecture</a><a href="engineering-design.html">Engineering Design</a><a href="simulation.html">Gazebo Simulation</a><a href="vision-system.html">Vision System</a><a href="motion-planning.html">Motion Planning &amp; IK</a><a href="performance.html">Performance</a><a href="development.html">Development &amp; Gallery</a><a href="team.html">Team &amp; Future Scope</a>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="../index.html">Home</a><span>/</span><span>Vision System</span></div>
+        <h1 class="section-title">Dual-Camera <span class="text-grad">Perception Architecture</span></h1>
+        <p class="section-desc">
+          Live dual-camera Gazebo feeds captured on <span class="mono">/chin_camera/image_raw</span> (640×480 @ 21.9 Hz) and <span class="mono">/top_camera/image_raw</span> (640×480 @ 13.1 Hz), mounted to <span class="mono">link1</span> in <span class="mono">mybuddy_with_grippers.urdf</span>.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-2 reveal">
+          <!-- CAM 01: Chin Camera -->
+          <div class="cam-panel">
+            <div class="cam-feed" style="padding:0;">
+              <img src="../assets/images/cam01_chin.jpg" alt="Chin Camera live Gazebo feed showing dual grippers and RGB cubes" style="width:100%;height:100%;object-fit:cover;">
+              <div class="scan-line"></div>
+              <span class="hud-corner hud-tl">CAM 01 // CHIN CAMERA</span>
+              <span class="hud-corner hud-tr">GAZEBO LIVE FEED</span>
+              <span class="hud-corner hud-bl">/chin_camera/image_raw</span>
+              <span class="hud-corner hud-br">640×480 @ 21.9 Hz</span>
+            </div>
+            <div class="cam-meta">
+              <h3 style="font-family:var(--font-display);font-size:1.2rem;margin-bottom:0.4rem;">Chin Camera (<span class="mono" style="font-size:0.88rem;color:var(--accent-cyan);">chin_camera_optical_frame</span>)</h3>
+              <p class="info-card-note" style="margin-bottom:0.75rem;">
+                Mounted near workspace front (<span class="mono">xyz: −0.08, 0.0, 0.05 m</span>, pitch <span class="mono">45°</span> downward) for close-range gripper alignment and cube-stacking observation.
+              </p>
+              <ul class="arch-spec-list" style="margin-top:0;">
+                <li>URDF Parent: <span style="color:var(--accent-cyan)">link1</span> → <span style="color:#34d399">chin_camera_optical_frame</span></li>
+                <li>Observed Gazebo Stream: <span style="color:#fff">640×480 @ 21.9 Hz</span></li>
+                <li>Local Sim Topic: <span style="color:var(--text-muted)">/camera/chin/image_raw</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- CAM 02: Top Camera -->
+          <div class="cam-panel">
+            <div class="cam-feed top-cam" style="padding:0;">
+              <img src="../assets/images/cam02_top.jpg" alt="Top Camera overhead Gazebo feed showing white assembly plate and RGB cubes" style="width:100%;height:100%;object-fit:cover;">
+              <div class="scan-line"></div>
+              <span class="hud-corner hud-tl" style="color:#c4b5fd;border-color:rgba(139,92,246,0.45);">CAM 02 // TOP CAMERA</span>
+              <span class="hud-corner hud-tr">GAZEBO LIVE FEED</span>
+              <span class="hud-corner hud-bl" style="color:#c4b5fd;border-color:rgba(139,92,246,0.4);">/top_camera/image_raw</span>
+              <span class="hud-corner hud-br" style="color:#c4b5fd;border-color:rgba(139,92,246,0.4);">640×480 @ 13.1 Hz</span>
+            </div>
+            <div class="cam-meta">
+              <h3 style="font-family:var(--font-display);font-size:1.2rem;margin-bottom:0.4rem;">Top Camera (<span class="mono" style="font-size:0.88rem;color:#c4b5fd;">top_camera_optical_frame</span>)</h3>
+              <p class="info-card-note" style="margin-bottom:0.75rem;">
+                Overhead mount (<span class="mono">xyz: −0.05, 0.0, 0.44 m</span>, pitch <span class="mono">20°</span> downward) providing global table visibility across both arm workspaces.
+              </p>
+              <ul class="arch-spec-list" style="margin-top:0;">
+                <li>URDF Parent: <span style="color:#c4b5fd">link1</span> → <span style="color:#34d399">top_camera_optical_frame</span></li>
+                <li>Observed Gazebo Stream: <span style="color:#fff">640×480 @ 13.1 Hz</span></li>
+                <li>Intrinsics (Sim): <span style="color:var(--text-muted)">fx=fy=300 px, cx=160, cy=120</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="card reveal" style="margin-top:1.75rem;">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.75rem;margin-bottom:1rem;">
+            <h3 style="font-family:var(--font-display);font-size:1.25rem;">Full Live Vision &amp; Physics Monitoring View</h3>
+            <span class="status-pill status-verified">Captured in Gazebo</span>
+          </div>
+          <img src="../assets/images/gazebo_vision_dashboard.jpg" alt="MyBuddy 280 Live Vision and Physics Monitoring Dashboard" style="width:100%;border-radius:12px;border:1px solid var(--border-subtle);">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;">
+      <div><div style="font-family:var(--font-display);font-weight:700;">MyBuddy 280 Dual-Arm Robotics Portfolio</div><div class="mono" style="font-size:0.72rem;color:var(--text-muted);">© 2025–2026 Team 01 • KLE Technological University</div></div>
+      <a href="motion-planning.html" class="btn btn-secondary">Next: Motion Planning →</a>
+    </div>
+  </footer>
+
+  <script src="../js/project-data.js"></script>
+  <script src="../js/portfolio.js"></script>
+</body>
+</html>
