@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Team 01, Faculty Mentorship, and Future Scope — KLE Technological University.">
+  <title>Team &amp; Future Scope | MyBuddy 280</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/portfolio.css">
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="blueprint-grid" aria-hidden="true"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-brand"><span class="brand-mark">MB</span><span class="brand-text"><span class="brand-title">MyBuddy 280</span><span class="brand-sub">SDP • Team 01</span></span></a>
+      <nav class="nav-links-wrap" aria-label="Primary navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="overview.html" class="nav-link">Overview</a></li>
+          <li><a href="architecture.html" class="nav-link">Architecture</a></li>
+          <li><a href="engineering-design.html" class="nav-link">Engineering Design</a></li>
+          <li><a href="simulation.html" class="nav-link">Simulation</a></li>
+          <li><a href="vision-system.html" class="nav-link">Vision System</a></li>
+          <li><a href="motion-planning.html" class="nav-link">Motion Planning</a></li>
+          <li><a href="performance.html" class="nav-link">Performance</a></li>
+          <li><a href="development.html" class="nav-link">Development</a></li>
+          <li><a href="team.html" class="nav-link active">Team</a></li>
+          <span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer">
+    <a href="../index.html">Home</a><a href="overview.html">Overview &amp; Objectives</a><a href="architecture.html">System Architecture</a><a href="engineering-design.html">Engineering Design</a><a href="simulation.html">Gazebo Simulation</a><a href="vision-system.html">Vision System</a><a href="motion-planning.html">Motion Planning &amp; IK</a><a href="performance.html">Performance</a><a href="development.html">Development &amp; Gallery</a><a href="team.html">Team &amp; Future Scope</a>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="../index.html">Home</a><span>/</span><span>Team &amp; Future Scope</span></div>
+        <h1 class="section-title">Team 01 — <span class="text-grad">KLE Technological University</span></h1>
+        <p class="section-desc">School of Automation and Robotics, BVB Campus, Hubballi. Individual role descriptions are editable in <span class="mono">js/project-data.js</span>.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-4 reveal" id="teamGrid" style="margin-bottom:2rem;"></div>
+
+        <div class="grid-3 reveal" style="margin-bottom:4.5rem;">
+          <div class="card">
+            <div class="info-card-label">Head of Department (HOD)</div>
+            <div class="info-card-value">Dr. Vinayak Kulkarni</div>
+            <div class="info-card-note">School of Automation and Robotics, KLE Tech.</div>
+          </div>
+          <div class="card">
+            <div class="info-card-label">Project Guides</div>
+            <div class="info-card-value" style="font-size:1.05rem;">Dr. Rakesh P. Tapaskar</div>
+            <div class="info-card-value" style="font-size:1.05rem;">Mr. Vijay S. Kanavi</div>
+            <div class="info-card-note">Assistant Professors • Academic Mentorship</div>
+          </div>
+          <div class="card">
+            <div class="info-card-label">Course Coordinators</div>
+            <div class="info-card-value" style="font-size:1.05rem;">Mr. Vijay S. Kanavi</div>
+            <div class="info-card-value" style="font-size:1.05rem;">Mrs. Channavva Soori</div>
+            <div class="info-card-note">Assistant Professors • SDP Evaluation</div>
+          </div>
+        </div>
+
+        <div class="section-head reveal">
+          <span class="eyebrow">Future Scope</span>
+          <h2 class="section-title">Planned Next-Phase Enhancements</h2>
+          <p class="section-desc">Clearly separated from currently implemented workspace components.</p>
+        </div>
+
+        <div class="grid-4 reveal">
+          <div class="card"><span class="status-pill status-planned" style="margin-bottom:0.7rem;">Planned</span><div class="info-card-value" style="font-size:1rem;">Vision Localization</div><div class="info-card-note">OpenCV / AprilTag or RGB-D 6D object pose detection.</div></div>
+          <div class="card"><span class="status-pill status-planned" style="margin-bottom:0.7rem;">Planned</span><div class="info-card-value" style="font-size:1rem;">Precision Grasping</div><div class="info-card-note">Visual servoing &amp; sub-10 mm placement tolerance.</div></div>
+          <div class="card"><span class="status-pill status-planned" style="margin-bottom:0.7rem;">Planned</span><div class="info-card-value" style="font-size:1rem;">Real-Robot Validation</div><div class="info-card-note">Closed-loop execution on physical MyBuddy 280 Pi.</div></div>
+          <div class="card"><span class="status-pill status-planned" style="margin-bottom:0.7rem;">Planned</span><div class="info-card-value" style="font-size:1rem;">Force &amp; Contact Feedback</div><div class="info-card-note">Compliant assembly for multi-part industrial mating.</div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;">
+      <div><div style="font-family:var(--font-display);font-weight:700;">MyBuddy 280 Dual-Arm Robotics Portfolio</div><div class="mono" style="font-size:0.72rem;color:var(--text-muted);">© 2025–2026 Team 01 • KLE Technological University</div></div>
+      <a href="../index.html" class="btn btn-secondary">Back to Home →</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status">Copied!</div>
+  <script src="../js/project-data.js"></script>
+  <script src="../js/portfolio.js"></script>
+</body>
+</html>

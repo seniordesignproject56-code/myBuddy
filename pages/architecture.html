@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="System Architecture — ROS 2 Humble, MoveIt 2, FastDDS, and Hardware Bridge for MyBuddy 280.">
+  <title>System Architecture | MyBuddy 280</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/portfolio.css">
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="blueprint-grid" aria-hidden="true"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-brand"><span class="brand-mark">MB</span><span class="brand-text"><span class="brand-title">MyBuddy 280</span><span class="brand-sub">SDP • Team 01</span></span></a>
+      <nav class="nav-links-wrap" aria-label="Primary navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="overview.html" class="nav-link">Overview</a></li>
+          <li><a href="architecture.html" class="nav-link active">Architecture</a></li>
+          <li><a href="engineering-design.html" class="nav-link">Engineering Design</a></li>
+          <li><a href="simulation.html" class="nav-link">Simulation</a></li>
+          <li><a href="vision-system.html" class="nav-link">Vision System</a></li>
+          <li><a href="motion-planning.html" class="nav-link">Motion Planning</a></li>
+          <li><a href="performance.html" class="nav-link">Performance</a></li>
+          <li><a href="development.html" class="nav-link">Development</a></li>
+          <li><a href="team.html" class="nav-link">Team</a></li>
+          <span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer">
+    <a href="../index.html">Home</a><a href="overview.html">Overview &amp; Objectives</a><a href="architecture.html">System Architecture</a><a href="engineering-design.html">Engineering Design</a><a href="simulation.html">Gazebo Simulation</a><a href="vision-system.html">Vision System</a><a href="motion-planning.html">Motion Planning &amp; IK</a><a href="performance.html">Performance</a><a href="development.html">Development &amp; Gallery</a><a href="team.html">Team &amp; Future Scope</a>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="../index.html">Home</a><span>/</span><span>System Architecture</span></div>
+        <h1 class="section-title">Interactive ROS 2 <span class="text-grad">Data &amp; Control Pipeline</span></h1>
+        <p class="section-desc">Select any block in the pipeline to inspect the exact ROS 2 packages, topics, nodes, and verified implementation status from the ROS 2 workspace.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="arch-layout reveal">
+          <div class="arch-pipeline" id="archPipeline"></div>
+          <div class="card arch-inspector" id="archInspector">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.75rem;margin-bottom:0.8rem;">
+              <span class="mono" id="archInspStep" style="font-size:0.74rem;color:var(--accent-cyan);">STAGE 01</span>
+              <span class="status-pill status-partial" id="archInspStatus">Frames &amp; Sim Feed Verified</span>
+            </div>
+            <h3 id="archInspTitle" style="font-family:var(--font-display);font-size:1.55rem;margin-bottom:0.35rem;">Vision Sensors</h3>
+            <p id="archInspSub" class="mono" style="font-size:0.78rem;color:var(--text-muted);margin-bottom:1rem;">Chin &amp; Top Cameras</p>
+            <p id="archInspDesc" style="color:var(--text-secondary);font-size:0.93rem;line-height:1.7;"></p>
+            <ul class="arch-spec-list" id="archInspSpecs"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;">
+      <div><div style="font-family:var(--font-display);font-weight:700;">MyBuddy 280 Dual-Arm Robotics Portfolio</div><div class="mono" style="font-size:0.72rem;color:var(--text-muted);">© 2025–2026 Team 01 • KLE Technological University</div></div>
+      <a href="engineering-design.html" class="btn btn-secondary">Next: Engineering Design →</a>
+    </div>
+  </footer>
+
+  <script src="../js/project-data.js"></script>
+  <script src="../js/portfolio.js"></script>
+</body>
+</html>

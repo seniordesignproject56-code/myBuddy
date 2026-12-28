@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Development Journey, Technology Stack, Engineering Challenges & Media Gallery — MyBuddy 280.">
+  <title>Development &amp; Gallery | MyBuddy 280</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/portfolio.css">
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="blueprint-grid" aria-hidden="true"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-brand"><span class="brand-mark">MB</span><span class="brand-text"><span class="brand-title">MyBuddy 280</span><span class="brand-sub">SDP • Team 01</span></span></a>
+      <nav class="nav-links-wrap" aria-label="Primary navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="overview.html" class="nav-link">Overview</a></li>
+          <li><a href="architecture.html" class="nav-link">Architecture</a></li>
+          <li><a href="engineering-design.html" class="nav-link">Engineering Design</a></li>
+          <li><a href="simulation.html" class="nav-link">Simulation</a></li>
+          <li><a href="vision-system.html" class="nav-link">Vision System</a></li>
+          <li><a href="motion-planning.html" class="nav-link">Motion Planning</a></li>
+          <li><a href="performance.html" class="nav-link">Performance</a></li>
+          <li><a href="development.html" class="nav-link active">Development</a></li>
+          <li><a href="team.html" class="nav-link">Team</a></li>
+          <span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer">
+    <a href="../index.html">Home</a><a href="overview.html">Overview &amp; Objectives</a><a href="architecture.html">System Architecture</a><a href="engineering-design.html">Engineering Design</a><a href="simulation.html">Gazebo Simulation</a><a href="vision-system.html">Vision System</a><a href="motion-planning.html">Motion Planning &amp; IK</a><a href="performance.html">Performance</a><a href="development.html">Development &amp; Gallery</a><a href="team.html">Team &amp; Future Scope</a>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="../index.html">Home</a><span>/</span><span>Development &amp; Gallery</span></div>
+        <h1 class="section-title">Engineering Stack, <span class="text-grad">Milestones &amp; Gallery</span></h1>
+        <p class="section-desc">Verified software tools, 12-stage project evolution, engineering challenges, and simulation screenshots.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-4 reveal" style="margin-bottom:5rem;">
+          <div class="card"><div class="info-card-label">Middleware</div><div class="info-card-value">ROS 2 Humble</div><div class="info-card-note">FastDDS networking, TF2, action servers &amp; launch system.</div></div>
+          <div class="card"><div class="info-card-label">Simulation</div><div class="info-card-value">Gazebo</div><div class="info-card-note">Physics simulation host (ThinkStation P360) + local URDF.</div></div>
+          <div class="card"><div class="info-card-label">Visualization</div><div class="info-card-value">RViz 2</div><div class="info-card-note">Robot model, TF frames, markers &amp; camera displays.</div></div>
+          <div class="card"><div class="info-card-label">Motion Planning</div><div class="info-card-value">MoveIt 2</div><div class="info-card-note">SRDF planning groups, KDL IK &amp; controller manager.</div></div>
+          <div class="card"><div class="info-card-label">Modeling</div><div class="info-card-value">URDF / DAE / STL</div><div class="info-card-note">13-DOF MyBuddy, adaptive grippers &amp; <span class="mono">SDP_cube.STL</span>.</div></div>
+          <div class="card"><div class="info-card-label">Development</div><div class="info-card-value">Python 3 &amp; Shell</div><div class="info-card-note">ROS 2 drivers, camera sim, cube publisher &amp; setup scripts.</div></div>
+          <div class="card"><div class="info-card-label">Hardware SDK</div><div class="info-card-value">pymycobot</div><div class="info-card-note"><span class="mono">MyBuddySocket</span> TCP:9000 &amp; USB serial bridge.</div></div>
+          <div class="card"><div class="info-card-label">Operating System</div><div class="info-card-value">Ubuntu Linux</div><div class="info-card-note">Workstation environment supporting ROS 2 Humble &amp; RViz2.</div></div>
+        </div>
+
+        <div class="section-head reveal">
+          <span class="eyebrow">Development Journey</span>
+          <h2 class="section-title">Project Milestones</h2>
+        </div>
+
+        <div class="timeline reveal" style="margin-bottom:5rem;">
+          <div class="tl-item"><span class="tl-idx">01</span><div><strong>Concept &amp; Requirements</strong><div class="info-card-note">Dual-arm cooperative assembly scope &amp; technical specification.</div></div></div>
+          <div class="tl-item"><span class="tl-idx">02</span><div><strong>MyBuddy 280 Model Setup</strong><div class="info-card-note">Integrated Elephant Robotics <span class="mono">mycobot_ros2</span> description meshes.</div></div></div>
+          <div class="tl-item"><span class="tl-idx">03</span><div><strong>URDF &amp; Gripper Integration</strong><div class="info-card-note">Built <span class="mono">mybuddy_with_grippers.urdf</span> with mimic fingers &amp; TCP frames.</div></div></div>
+          <div class="tl-item"><span class="tl-idx">04</span><div><strong>RViz 2 Visualisation</strong><div class="info-card-note">Verified robot model &amp; TF tree (<span class="mono">rviz_mybuddy_verification.png</span>).</div></div></div>
+          <div class="tl-item"><span class="tl-idx">05</span><div><strong>Gazebo Environment</strong><div class="info-card-note">Prepared <span class="mono">mybuddy_gazebo.urdf</span> &amp; remote ThinkStation P360 bridge.</div></div></div>
+          <div class="tl-item"><span class="tl-idx">06</span><div><strong>Joint Control &amp; MoveIt 2</strong><div class="info-card-note">Configured <span class="mono">firefighter.srdf</span>, KDL IK &amp; action servers.</div></div></div>
+          <div class="tl-item"><span class="tl-idx">07</span><div><strong>Dual-Camera TF &amp; Sim Feed</strong><div class="info-card-note">Mounted chin/top optical frames &amp; synthetic 10 Hz streams.</div></div></div>
+          <div class="tl-item"><span class="tl-idx">08</span><div><strong>Unified Hardware Driver</strong><div class="info-card-note">Implemented mutex-locked Wi-Fi TCP driver capped at 10% speed.</div></div></div>
+          <div class="tl-item"><span class="tl-idx">09</span><div><strong>IK Optimization (2-Cube)</strong><div class="info-card-note">Provisional centering error drop: 118.1 mm → 22.0 mm.</div></div></div>
+          <div class="tl-item"><span class="tl-idx">10</span><div><strong>3-Cube Assembly Run</strong><div class="info-card-note">Pending final Gazebo video upload &amp; stage confirmation.</div></div></div>
+          <div class="tl-item"><span class="tl-idx">11</span><div><strong>Autonomous Vision Node</strong><div class="info-card-note">Planned OpenCV / 6D pose estimation replacing static TF marker.</div></div></div>
+          <div class="tl-item"><span class="tl-idx">12</span><div><strong>Physical Validation</strong><div class="info-card-note">Planned real-world MyBuddy 280 Pi hardware trials.</div></div></div>
+        </div>
+
+        <div class="section-head reveal">
+          <span class="eyebrow">Engineering Challenges</span>
+          <h2 class="section-title">Challenge → Approach → <span class="text-grad">Result</span></h2>
+        </div>
+
+        <div class="grid-3 reveal" id="challengesGrid" style="margin-bottom:5rem;"></div>
+
+        <div class="section-head reveal">
+          <span class="eyebrow">Project Media Gallery</span>
+          <h2 class="section-title">Verified Visuals &amp; <span class="text-grad">Asset Showcase</span></h2>
+          <p class="section-desc">Click any verified project image to inspect it in fullscreen lightbox mode.</p>
+        </div>
+
+        <div class="gallery-grid reveal">
+          <figure class="gallery-item span-2" data-src="../assets/images/gazebo_vision_dashboard.jpg" data-caption="MyBuddy 280 Live Vision &amp; Physics Monitoring Dashboard alongside Gazebo Simulation">
+            <img src="../assets/images/gazebo_vision_dashboard.jpg" alt="MyBuddy 280 Live Vision and Physics Dashboard" loading="lazy">
+            <figcaption class="gallery-cap"><span>Gazebo + Vision &amp; Physics Dashboard</span><span class="status-pill status-verified">Simulation</span></figcaption>
+          </figure>
+          <figure class="gallery-item" data-src="../assets/images/gazebo_dual_arm_setup.jpg" data-caption="MyBuddy 280 Dual-Arm Gazebo Environment with Red, Green, and Blue Assembly Cubes">
+            <img src="../assets/images/gazebo_dual_arm_setup.jpg" alt="Gazebo dual-arm cube setup" loading="lazy">
+            <figcaption class="gallery-cap"><span>Gazebo Workspace</span><span class="status-pill status-verified">Simulation</span></figcaption>
+          </figure>
+          <figure class="gallery-item" data-src="../assets/images/hero_dual_arm.jpg" data-caption="Elephant Robotics MyBuddy 280 — Primary Dual-Arm Hardware Platform">
+            <img src="../assets/images/hero_dual_arm.jpg" alt="MyBuddy 280 robot platform" loading="lazy">
+            <figcaption class="gallery-cap"><span>MyBuddy 280 Platform</span><span class="status-pill status-verified">Hardware</span></figcaption>
+          </figure>
+          <figure class="gallery-item" data-src="../assets/images/rviz_mybuddy_verification.png" data-caption="RViz2 URDF Verification — Joint State Sliders &amp; Base Frame">
+            <img src="../assets/images/rviz_mybuddy_verification.png" alt="RViz2 verification screenshot" loading="lazy">
+            <figcaption class="gallery-cap"><span>RViz2 Verification</span><span class="status-pill status-verified">mybuddy_ws</span></figcaption>
+          </figure>
+          <figure class="gallery-item" data-src="../assets/images/dual_arm_rviz.png" data-caption="MyBuddy 280 Dual-Arm TF Frames Inside RViz (dual_arm.rviz)">
+            <img src="../assets/images/dual_arm_rviz.png" alt="Dual-arm RViz TF screenshot" loading="lazy">
+            <figcaption class="gallery-cap"><span>Dual-Arm TF Tree</span><span class="status-pill status-verified">mybuddy_ws</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;">
+      <div><div style="font-family:var(--font-display);font-weight:700;">MyBuddy 280 Dual-Arm Robotics Portfolio</div><div class="mono" style="font-size:0.72rem;color:var(--text-muted);">© 2025–2026 Team 01 • KLE Technological University</div></div>
+      <a href="team.html" class="btn btn-secondary">Next: Team &amp; Future Scope →</a>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">×</button>
+    <img id="lightboxImg" src="" alt="">
+    <div id="lightboxCap" class="mono" style="font-size:0.8rem;color:var(--text-secondary);text-align:center;"></div>
+  </div>
+
+  <script src="../js/project-data.js"></script>
+  <script src="../js/portfolio.js"></script>
+</body>
+</html>
